@@ -12,7 +12,8 @@ import wordcloud
 
 from .models import Event, Issue, PullRequest
 from .parser import (
-    date_diff, filter_issues, format_date, get_active_labels, utc_to_local,
+    date_diff, filter_issues, filter_prs_by_time, format_date,
+    get_active_labels, utc_to_local,
 )
 from .analyzer import calculate_ranges, get_subset
 
